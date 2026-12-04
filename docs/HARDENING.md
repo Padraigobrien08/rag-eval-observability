@@ -100,5 +100,5 @@ flowchart LR
 ## Related reading
 
 - **[RUNBOOK.md](./RUNBOOK.md)** — incidents, health checks, and SLOs.
-- **[SECURITY.md](../SECURITY.md)** — security policy and vulnerability reporting.
+- **Vulnerability reporting** — use GitHub's private vulnerability reporting (Security tab → Report a vulnerability).
 - **[`ENV_VARS.md`](./ENV_VARS.md)** — full variable list.

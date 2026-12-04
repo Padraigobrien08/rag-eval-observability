@@ -155,13 +155,13 @@ curl -X POST http://localhost:8000/api/v1/query \
 - **Get started** — [Quick start](#quick-start) · [DEVELOPMENT.md](./docs/DEVELOPMENT.md) · [ENV_VARS.md](./docs/ENV_VARS.md)
 - **Understand it** — [docs/THESIS.md](./docs/THESIS.md) (the product argument) · [docs/BENCHMARKS.md](./docs/BENCHMARKS.md) · [docs/OBSERVABILITY.md](./docs/OBSERVABILITY.md) · [docs/API_CONTRACT.md](./docs/API_CONTRACT.md)
 - **Ship & operate** — [DEPLOYMENT.md](./docs/DEPLOYMENT.md) · [docs/RUNBOOK.md](./docs/RUNBOOK.md) (health, incidents, SLOs) · [docs/HARDENING.md](./docs/HARDENING.md) (`API_KEY`, threat model) · [docs/EVAL_CI.md](./docs/EVAL_CI.md)
-- **Contribute** — [CONTRIBUTING.md](./CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) · [CHANGELOG.md](./CHANGELOG.md)
+- **Contribute** — [CONTRIBUTING.md](./CONTRIBUTING.md) · [CHANGELOG.md](./CHANGELOG.md)
 
 ## Security
 
 The backend ships an **API-key gate** (`optional_api_key_middleware`). The recommended posture for any public deployment — including the live demo — is the **trusted-proxy pattern**: set `API_KEY` on the backend and the same value as `BACKEND_API_KEY` on the Next.js proxy, which injects it server-side. Public visitors reach the app through the proxy (with its own guest auth + per-IP rate limits); **direct hits to the backend origin get `401`**, so billed OpenAI calls aren't openly exposed. Left empty, the backend stays open for zero-config local dev.
 
-See **[docs/HARDENING.md](./docs/HARDENING.md)** and [SECURITY.md](./SECURITY.md) for the full posture, threat model, and multi-tenant guidance.
+See **[docs/HARDENING.md](./docs/HARDENING.md)** for the full posture, threat model, and multi-tenant guidance.
 
 ## Contributing
 

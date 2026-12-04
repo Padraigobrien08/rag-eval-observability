@@ -35,11 +35,9 @@ This index maps every doc so you can find the right one fast.
 | Doc                            | What it covers                                                           |
 | ------------------------------ | ------------------------------------------------------------------------ |
 | [HARDENING.md](./HARDENING.md) | `API_KEY`, rate limits, CORS, multi-tenant posture, and the threat model |
-| [SECURITY.md](../SECURITY.md)  | Security policy and vulnerability reporting                              |
 
 ## Contribute
 
 | Doc                                         | What it covers                                |
 | ------------------------------------------- | --------------------------------------------- |
 | [CONTRIBUTING.md](../CONTRIBUTING.md)       | How to propose changes, run checks, open a PR |
-| [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) | Community standards                           |

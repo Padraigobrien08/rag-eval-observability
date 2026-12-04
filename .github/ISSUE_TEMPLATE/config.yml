@@ -5,7 +5,7 @@ contact_links:
     about: See retrieval, citations, per-answer latency/cost, and the eval/query-log pages in action.
   - name: Security vulnerability
     url: https://github.com/Padraigobrien08/rag-eval-observability/security/policy
-    about: Please report security issues privately per SECURITY.md — do not open a public issue.
+    about: Please report security issues privately via GitHub's private vulnerability reporting (Security tab → Report a vulnerability) — do not open a public issue.
   - name: Documentation
     url: https://github.com/Padraigobrien08/rag-eval-observability/tree/main/docs
     about: Architecture, observability, benchmarks, hardening, runbook, and API contract.
