@@ -210,9 +210,12 @@ jobs:
             git rm -rf . >/dev/null 2>&1 || true
           fi
           cp "$GITHUB_WORKSPACE/coverage.json" coverage.json
+          # Vercel reads vercel.json from the commit it deploys, and this orphan
+          # branch never sees main's, so it needs its own to skip deployments.
+          echo '{"git":{"deploymentEnabled":false}}' > vercel.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add coverage.json
+          git add coverage.json vercel.json
           if git diff --cached --quiet; then
             echo "coverage badge unchanged"
           else
