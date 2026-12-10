@@ -24,7 +24,7 @@ const nextConfig = {
       config.cache = false
     }
 
-    // Fix for pdfjs-dist in Next.js
+    // Keep Node-only modules out of the client bundle
     if (!isServer) {
       config.resolve.fallback = {
         ...config.resolve.fallback,
@@ -39,12 +39,6 @@ const nextConfig = {
       // Exclude server-only packages from client bundle
       config.externals = config.externals || []
       config.externals.push('pg', 'pg-native')
-
-      // Prevent pdfjs-dist from being processed as ES module
-      config.module.rules.push({
-        test: /node_modules\/pdfjs-dist/,
-        type: 'javascript/auto',
-      })
     }
 
     return config

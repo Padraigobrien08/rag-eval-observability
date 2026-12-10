@@ -38,6 +38,6 @@ This index maps every doc so you can find the right one fast.
 
 ## Contribute
 
-| Doc                                         | What it covers                                |
-| ------------------------------------------- | --------------------------------------------- |
-| [CONTRIBUTING.md](../CONTRIBUTING.md)       | How to propose changes, run checks, open a PR |
+| Doc                                   | What it covers                                |
+| ------------------------------------- | --------------------------------------------- |
+| [CONTRIBUTING.md](../CONTRIBUTING.md) | How to propose changes, run checks, open a PR |
