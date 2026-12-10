@@ -27,3 +27,9 @@ updates:
     directory: /backend
     schedule:
       interval: monthly
+    ignore:
+      # A Python minor upgrade (3.11 -> 3.x) is a deliberate change that needs
+      # wheels for every backend dependency. The 3.11-slim tag already picks up
+      # 3.11 patch releases on its own.
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
