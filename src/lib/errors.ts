@@ -1,10 +1,5 @@
 export type ErrorType =
-  | 'bad_request'
-  | 'unauthorized'
-  | 'forbidden'
-  | 'not_found'
-  | 'rate_limit'
-  | 'offline'
+  'bad_request' | 'unauthorized' | 'forbidden' | 'not_found' | 'rate_limit' | 'offline'
 
 export type Surface =
   | 'chat'
