@@ -13,13 +13,7 @@ export const TOLERANCE = 0.02
 export const EPS = 1e-6
 
 export type RowStatus =
-  | 'same'
-  | 'hit5-regressed'
-  | 'hit5-improved'
-  | 'mrr-down'
-  | 'mrr-up'
-  | 'only-a'
-  | 'only-b'
+  'same' | 'hit5-regressed' | 'hit5-improved' | 'mrr-down' | 'mrr-up' | 'only-a' | 'only-b'
 
 export type DiffRow = {
   caseId: string
